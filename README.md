@@ -6,8 +6,8 @@
 
 <div id="stats" align="center">
   <h3>📊 Stats</h3>
-  <img alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=itsdust0n&show_icons=true&include_all_commits=true&theme=dark">
-  <img alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=itsdust0n&theme=dark">
+  [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=itsdust0n&show_icons=true&include_all_commits=true&theme=dark)](https://github-stats-extended.vercel.app/api?username=itsdust0n&show_icons=true&include_all_commits=true&theme=dark)
+  [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=itsdust0n&layout=compact&langs_count=4&theme=dark)](https://github-stats-extended.vercel.app/api/top-langs?username=itsdust0n&layout=compact&langs_count=4&theme=dark)
 </div>
 
 ---
