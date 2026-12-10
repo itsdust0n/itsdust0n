@@ -51,7 +51,7 @@
       </tr>
       <tr>
         <td>Bangkok (moved here)</td>
-        <td>-</td>
+        <td>22 August</td>
         <td>-</td>
       </tr>
       <tr>
@@ -66,5 +66,5 @@
       </tr>
     </tbody>
   </table>
-  <p><i>Previous vacation calendars will be available in <a href="https://github.com/itsdust0n/itsdust0n/vacation_calendars">this repository.</a></i></p>
+  <p><i>Previous vacation calendars will be available in <a href="https://github.com/itsdust0n/itsdust0n/tree/main/vacation_calendars">this repository</a>.</i></p>
 </div>
