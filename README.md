@@ -7,7 +7,7 @@
 <div id="stats" align="center">
   <h3>📊 Stats</h3>
   <img alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=itsdust0n&show_icons=true&include_all_commits=true&theme=dark">
-  <img alt="GitHub Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs?username=itsdust0n&layout=compact&langs_count=4&theme=dark">
+  <!-- <img alt="GitHub Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs?username=itsdust0n&layout=compact&langs_count=4&theme=dark"> -->
 </div>
 
 ---
@@ -43,6 +43,11 @@
         <td>Ufa</td>
         <td>27 April</td>
         <td>29 April</td>
+      </tr>
+      <tr>
+        <td>Moscow</td>
+        <td>11 June</td>
+        <td>06 July</td>
       </tr>
       <tr>
         <td>Bangkok (moved here)</td>

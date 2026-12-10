@@ -20,6 +20,11 @@
         <td>16 July</td>
         <td>30 July</td>
       </tr>
+      <tr>
+        <td>Kostanay</td>
+        <td>27 October</td>
+        <td>30 October</td>
+      </tr>
     </tbody>
   </table>
   <p><i>Old vacation calendars will be available in <a href="https://github.com/itsdust0n/itsdust0n">repo</i>.</a></p>
