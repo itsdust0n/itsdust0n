@@ -6,15 +6,15 @@
 
 <div id="stats" align="center">
   <h3>📊 Stats</h3>
-  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=itsdust0n&show_icons=true&theme=dark">
+  <img alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=itsdust0n&show_icons=true&include_all_commits=true&theme=dark">
   <img alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=itsdust0n&theme=dark">
 </div>
 
 ---
 
 <div id="vacation-calendar" align="center">
-  <h3>🏝 Vacation Calendar (2025)</h3>
-  <p>Follow updates on <a href="https://instagram.com/itsdust0n">my Instagram</a></p>
+  <h3>🏝 Vacation Calendar (2026)</h3>
+  <p>Follow my travel updates on <a href="https://instagram.com/itsdust0n">my Instagram</a></p>
   <table>
     <thead>
       <tr>
@@ -25,32 +25,41 @@
     </thead>
     <tbody>
       <tr>
-        <td>Istanbul</td>
-        <td>07 January</td>
-        <td>14 January</td>
+        <td>Moscow</td>
+        <td>04 January</td>
+        <td>10 January</td>
       </tr>
       <tr>
-        <td>Hong Kong</td>
-        <td>16 July</td>
-        <td>30 July</td>
+        <td>Dubai</td>
+        <td>15 February</td>
+        <td>24 February</td>
+      </tr>
+      <tr>
+        <td>Moscow</td>
+        <td>19 April</td>
+        <td>27 April</td>
+      </tr>
+      <tr>
+        <td>Ufa</td>
+        <td>27 April</td>
+        <td>29 April</td>
+      </tr>
+      <tr>
+        <td>Bangkok (moved here)</td>
+        <td>-</td>
+        <td>-</td>
+      </tr>
+      <tr>
+        <td>Ho Chi Minh City (Saigon)</td>
+        <td>31 October</td>
+        <td>04 November</td>
+      </tr>
+      <tr>
+        <td>Magnitogorsk</td>
+        <td>24 December</td>
+        <td>12 January 2027</td>
       </tr>
     </tbody>
   </table>
-  <p><i>Old vacation calendars will be available in <a href="https://github.com/itsdust0n/itsdust0n">repo</i>.</a></p>
+  <p><i>Previous vacation calendars will be available in <a href="https://github.com/itsdust0n/itsdust0n/vacation_calendars">this repository.</a></i></p>
 </div>
-
-
-<!--
-**itsdust0n/itsdust0n** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
